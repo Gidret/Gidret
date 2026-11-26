@@ -34,8 +34,8 @@ I've dreamed of building beautiful, world-changing applications since I was a ki
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,react,figma,blender)](https://skillicons.dev) <br>
-[![My Skills](https://skillicons.dev/icons?i=js,threejs,php,mysql,git)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,threejs,figma,blender)](https://skillicons.dev) <br>
+[![My Skills](https://skillicons.dev/icons?i=js,go,php,mysql,git)](https://skillicons.dev)
 
 
 <a href="https://github.com/anuraghazra/github-readme-stats">
