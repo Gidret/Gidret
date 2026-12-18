@@ -1,5 +1,5 @@
 <p align="center">
- <img width="100%" src="assets/push.gif" />
+ <img width="100%" src="assets/gidret.gif" />
 </p>
 
 <div align="center">
